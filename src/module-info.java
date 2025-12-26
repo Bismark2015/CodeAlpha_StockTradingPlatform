@@ -1,0 +1,2 @@
+module CodeAlpha_StockTradingPlatform {
+}
